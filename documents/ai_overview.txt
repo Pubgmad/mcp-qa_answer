@@ -1,0 +1,4 @@
+Artificial Intelligence Overview
+
+AI is transforming industries through machine learning, natural language processing, and computer vision.
+Key applications include autonomous vehicles, medical diagnosis, and intelligent assistants.
